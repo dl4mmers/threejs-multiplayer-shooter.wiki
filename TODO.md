@@ -1,7 +1,7 @@
 # TODO
 
 ## Dennis
-- Fadenkreuz
+- Spiel Overlay
 
 ## Henri
 - Levelmodell und Import in ThreeJS
